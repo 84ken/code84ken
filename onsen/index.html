@@ -542,8 +542,8 @@ tailwind.config = {
         <p class="text-xs font-medium text-pink-700 tracking-wider">HOW TO READ pH</p>
         <h3 class="font-serif text-xl font-bold text-slate-900 mt-1">「pH9」はどれくらいすごいのか — 目盛は対数、そして多数派</h3>
         <p class="mt-3 text-sm text-body leading-relaxed">
-          pHの数字は<strong class="text-slate-900">1増えるごとにアルカリ性が10倍になる対数目盛</strong>です。
-          だから <strong>9 と 11.3 の差は「2.3」ではなく、およそ200倍</strong>。ここを知らないと、数字の重みを読み違えます。
+          pHは水素イオンの量（正確には活量）を表す<strong class="text-slate-900">対数目盛</strong>で、1上がるごとに水素イオンは10分の1になります。
+          だから <strong>pH11.3の水素イオンはpH9.0のおよそ200分の1</strong>。見た目は「2.3」の差でも、目盛の上では大きな開きです。<br><span class="text-xs text-slate-500">※ この比は水素イオンについての比で、美肌効果やぬるぬる感、アルカリ度（滴定で測る量）の倍率ではありません。施設ごとのpHは測定日・温度の条件も違います。</span>
         </p>
 
         <div class="mt-4 bg-white rounded-xl border border-slate-200 overflow-hidden">
@@ -552,15 +552,15 @@ tailwind.config = {
               <thead>
                 <tr class="border-b border-slate-200 bg-gray-50">
                   <th scope="col" class="text-left py-2 px-3 text-xs font-medium text-slate-500 uppercase tracking-wider">pH</th>
-                  <th scope="col" class="text-left py-2 px-3 text-xs font-medium text-slate-500 uppercase tracking-wider">pH9 と比べたアルカリ性の強さ</th>
+                  <th scope="col" class="text-left py-2 px-3 text-xs font-medium text-slate-500 uppercase tracking-wider">pH9 と比べた水素イオンの量</th>
                   <th scope="col" class="text-left py-2 px-3 text-xs font-medium text-slate-500 uppercase tracking-wider">本ノートの例</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-100">
                 <tr><td class="py-2 px-3 font-medium text-slate-900">9.0</td><td class="py-2 px-3 text-sm text-body">基準（1倍）</td><td class="py-2 px-3 text-xs">新木鉱泉 9.6・満願の湯 9.3・花和楽の湯 9.9</td></tr>
-                <tr><td class="py-2 px-3 font-medium text-slate-900">10.1</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-slate-900">13倍</strong></td><td class="py-2 px-3 text-xs">玉川温泉（ときがわ）</td></tr>
-                <tr class="bg-pink-50"><td class="py-2 px-3 font-medium text-slate-900">11.1</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-pink-800">126倍</strong></td><td class="py-2 px-3 text-xs">秩父湯元 武甲温泉（横瀬）</td></tr>
-                <tr class="bg-pink-50"><td class="py-2 px-3 font-medium text-slate-900">11.3</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-pink-800">200倍</strong></td><td class="py-2 px-3 text-xs">都幾川温泉 旅館とき川（ときがわ）</td></tr>
+                <tr><td class="py-2 px-3 font-medium text-slate-900">10.1</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-slate-900">13分の1</strong></td><td class="py-2 px-3 text-xs">玉川温泉（ときがわ）</td></tr>
+                <tr class="bg-pink-50"><td class="py-2 px-3 font-medium text-slate-900">11.1</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-pink-800">126分の1</strong></td><td class="py-2 px-3 text-xs">秩父湯元 武甲温泉（横瀬）</td></tr>
+                <tr class="bg-pink-50"><td class="py-2 px-3 font-medium text-slate-900">11.3</td><td class="py-2 px-3 text-sm text-body">約 <strong class="text-pink-800">200分の1</strong></td><td class="py-2 px-3 text-xs">都幾川温泉 旅館とき川（ときがわ）</td></tr>
               </tbody>
             </table>
           </div>
@@ -927,7 +927,10 @@ tailwind.config = {
       <div class="mt-3 p-3 bg-amber-50 border border-amber-200 rounded-lg">
         <p class="text-sm text-amber-900 leading-relaxed">
           ⚠️ <strong>飲泉は、保健所の飲用許可がある温泉でのみ行えます。</strong>
-          浴槽の湯を口に含むのは不可。飲泉所・飲泉場が設けられている施設で、掲示された作法と1日の量（200〜1,000mL以内）を守ってください。
+          浴槽の湯を口に含むのは不可。飲泉所・飲泉場が設けられている施設で、<strong>掲示された量・方法</strong>を守ってください。
+          環境省の一般的な目安は<strong>1回100〜150mL程度、1日の総量はおよそ200〜500mLまで</strong>ですが、含まれる成分によってはさらに少なく制限されます。
+          飲泉を療養に使うなら専門知識のある医師の指導を受け、服薬中の方は主治医に相談してください。
+          <span class="block mt-1 text-xs text-amber-800">出典：環境省「禁忌症及び入浴又は飲用上の注意の掲示等の基準」（2014年7月1日）。以前ここに「200〜1,000mL以内」と書いていたのは誤りで、訂正しました。</span>
         </p>
       </div>
       <div class="mt-4 bg-white rounded-xl border border-slate-200 overflow-hidden">
@@ -1128,7 +1131,7 @@ tailwind.config = {
             <h3 class="text-base font-semibold text-slate-900">泉温（25℃以上か）</h3>
           </div>
           <p class="mt-2 text-sm text-body leading-relaxed">
-            源泉温度。25℃未満なら冷鉱泉で<strong>加温前提</strong>＝循環濾過の可能性が高い。42℃を超えていれば「加水・加温なしで入れる」プレミアム源泉。
+            源泉温度。25℃未満なら<strong>冷鉱泉</strong>、42℃以上なら<strong>高温泉</strong>。ただしこれは源泉の分類で、<strong>浴槽で加水・加温・循環しているかは源泉温度だけでは決まりません</strong>。施設の「温泉利用状況」の掲示で確かめましょう。
           </p>
         </li>
         <li class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
@@ -1388,7 +1391,7 @@ tailwind.config = {
 
           <article class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
             <div class="flex items-center gap-2"><span class="callout-tag">1</span><h4 class="text-sm font-semibold text-slate-900">泉温 42.7℃</h4></div>
-            <p class="text-xs text-body mt-2 leading-relaxed">42℃以上 → <strong>高温泉</strong>。加水・加温なしで入れる「源泉そのまま」レベル。</p>
+            <p class="text-xs text-body mt-2 leading-relaxed">42℃以上 → <strong>高温泉</strong>。温度だけなら加温せずに使える源泉。実際に加水・加温しているかは施設の掲示で確認。</p>
           </article>
 
           <article class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
@@ -1820,7 +1823,7 @@ tailwind.config = {
           地元住民が小さな切り傷・関節炎・神経痛の治療に何世紀も利用してきたと記されています。
         </p>
         <p class="mt-2 text-xs text-slate-500 leading-relaxed">
-          ※「日本で最初の公式通貨」＝和同開珎（708年）。その銅は秩父・黒谷の<strong>和銅遺跡</strong>で採掘された。
+          ※ 国交省解説文（2019年度作成）による説明です。和銅鉱泉の施設公式は武田信玄の時代からの開業と伝えており、両者の対応関係は確認中です。「日本で最初の公式通貨」＝和同開珎（708年）。その銅は秩父・黒谷の<strong>和銅遺跡</strong>で採掘された。
           第14章でみた「破砕帯に沿って湯が湧く」構造は、同じ地質が銅鉱脈も生んだことを意味する——<strong>鉱山と温泉が同じ地質の産物</strong>だった、という読みができる。
         </p>
 
@@ -1830,7 +1833,7 @@ tailwind.config = {
             <p class="mt-1.5 text-xs text-body leading-relaxed">
               元祖秩父七湯のうち<strong>3か所はすでに稼働していない</strong>。
               その代わりに<strong>3つの地元の温泉が新たに秩父七湯に加わった</strong>と明記されている。
-              つまり「秩父七湯」は固定された7軒の名簿ではなく、<strong>欠けたら補われる枠</strong>として今日まで続いてきた。
+              つまり「秩父七湯」は、資料によって顔ぶれの違う<strong>「7という枠」</strong>として語られてきた。<span class="text-slate-500">（欠けた湯を補う決まりがあったかどうかは確認できていない）</span>
             </p>
           </div>
           <div class="bg-white rounded-lg border border-slate-200 p-4">
@@ -2061,6 +2064,9 @@ tailwind.config = {
           <strong>七湯という枠への加入は新しい</strong>。「最古の湯が、新参メンバー」という逆転が起きている。
           <span class="text-slate-500">七湯が数えているのは湯の年齢ではなく、<strong>「いま巡れる湯が7つある」という状態</strong>だった、と考えると腑に落ちます。</span>
         </p>
+        <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+          ※ 言えるのは「歴史上の七湯」と「後年の観光案内などに出てくる別の構成」が併存していることまでです。欠けた湯を誰が・いつ・どんな決まりで補ったのかを示す記録は見つかっておらず、「枠」は本ノートがその併存を説明するための見方です。和銅鉱泉の「1200年以上前」も伝承の一つで、出典によって由来の説明が異なります。
+        </p>
       </div>
 
       <!-- 消滅には2種類ある -->
@@ -2075,9 +2081,9 @@ tailwind.config = {
           <h4 class="text-base font-bold text-slate-900 mt-1">物理的に、もう使えない</h4>
           <ul class="mt-3 space-y-1.5 text-sm text-body">
             <li>・<strong>梁場の湯</strong> — 1966年 下久保ダムで<strong>水没</strong></li>
-            <li>・<strong>大指の湯</strong> — 1923年 関東大震災で<strong>倒壊</strong></li>
+            <li>・<strong>大指の湯</strong> — 1923年 関東大震災で<strong>倒壊</strong>（源泉の現状は不明）</li>
           </ul>
-          <p class="mt-3 text-xs text-slate-500">湯そのものが地形ごと失われた型。復活の余地はない。</p>
+          <p class="mt-3 text-xs text-slate-500">梁場は湧出地ごと湖底に沈んだ型。大指は建物が倒壊したもので、源泉がどうなったかは確認できていません（建物の消失＝源泉の消失ではない）。</p>
         </div>
         <div class="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
           <p class="text-xs font-medium text-emerald-700 tracking-wider">② 宿だけ失われた</p>
@@ -2092,7 +2098,7 @@ tailwind.config = {
       <div class="mt-4 p-4 bg-gradient-to-br from-emerald-50 to-white border border-emerald-200 rounded-lg">
         <p class="text-sm text-body leading-relaxed">
           鳩の湯が<strong>はなのやとして実際に復活した</strong>ことは、②の型が机上の話ではないことを示しています。
-          第14章でみたとおり、秩父の湯は<strong>破砕帯から染み出す冷鉱泉</strong>——湧出そのものは、宿の経営とは無関係に続いている。
+          第14章でみたとおり、秩父の湯は<strong>破砕帯から染み出す冷鉱泉</strong>——湧出そのものは、宿の経営とは関係なく続いている可能性があります（源泉ごとに現地での確認が必要です）。
           <strong class="text-slate-900">「七湯という枠を埋め直す原資は、まだ山に残っている」</strong>という見方ができます。
         </p>
       </div>
@@ -2204,12 +2210,12 @@ tailwind.config = {
               <tr>
                 <td class="py-2 px-3 font-medium text-slate-900">和銅鉱泉<br>「薬師の湯」</td>
                 <td class="py-2 px-3 text-xs">秩父市黒谷<br>ゆの宿 和どう</td>
-                <td class="py-2 px-3 text-xs"><strong class="text-amber-700">秩父七湯の最古</strong>。和同開珎の銅採掘の過程で発見（1200年以上前）。目薬・切り傷に効いたことが名の由来</td>
+                <td class="py-2 px-3 text-xs"><strong class="text-amber-700">秩父七湯の最古</strong>。国交省解説文では和同開珎の銅採掘の過程で発見（1200年以上前）と伝わる（施設公式は武田信玄の時代の開業とする）。目薬・切り傷に効いたことが名の由来</td>
               </tr>
               <tr>
                 <td class="py-2 px-3 font-medium text-slate-900">両神温泉<br>「薬師の湯」</td>
                 <td class="py-2 px-3 text-xs">小鹿野町両神小森<br>国民宿舎 両神荘</td>
-                <td class="py-2 px-3 text-xs">町営の国民宿舎。pH9.2 の単純硫黄冷鉱泉。<strong>下の道の駅とは別源泉</strong></td>
+                <td class="py-2 px-3 text-xs">町営の国民宿舎。公式案内ではアルカリ性単純温泉・pH9.1・源泉25℃（加温）。<strong>下の道の駅とは別源泉</strong></td>
               </tr>
               <tr>
                 <td class="py-2 px-3 font-medium text-slate-900">道の駅 両神温泉<br>「薬師の湯」</td>
@@ -2255,9 +2261,9 @@ tailwind.config = {
               <tr><td class="py-2 px-3 font-medium text-slate-900">西谷津温泉 宮本の湯</td><td class="yes">○</td><td class="py-2 px-3 text-xs">¥900(600) / 11:00-15:00</td><td class="py-2 px-3 text-xs">土俵露天風呂・貸切風呂</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">大滝温泉 遊湯館</td><td class="yes">○</td><td class="py-2 px-3 text-xs">10:00-20:00（12〜3月は19:00）</td><td class="py-2 px-3 text-xs">道の駅大滝温泉内・33.1℃の自家源泉</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">秩父小鹿野温泉 梁山泊</td><td class="no">✕</td><td class="py-2 px-3 text-xs">—</td><td class="py-2 px-3 text-xs">2024年リブランド以降<strong>宿泊主体</strong>／食事付き日帰りは要予約</td></tr>
-              <tr><td class="py-2 px-3 font-medium text-slate-900">両神温泉薬師の湯（両神荘）</td><td class="yes">○</td><td class="py-2 px-3 text-xs">¥800(600) / 11:00-17:00</td><td class="py-2 px-3 text-xs">国民宿舎</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-slate-900">両神温泉薬師の湯（両神荘）</td><td class="yes">○</td><td class="py-2 px-3 text-xs">¥900 / 12:00-20:00（受付19:30まで）</td><td class="py-2 px-3 text-xs">国民宿舎・火曜サービスデー¥700</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">道の駅 両神温泉薬師の湯</td><td class="yes">○</td><td class="py-2 px-3 text-xs">¥600(240) / 10:00-20:00・火休</td><td class="py-2 px-3 text-xs">足湯は無料</td></tr>
-              <tr><td class="py-2 px-3 font-medium text-slate-900">秩父湯元 武甲温泉</td><td class="yes">○</td><td class="py-2 px-3 text-xs">平日¥700 土日祝¥800 / 10:00-22:00</td><td class="py-2 px-3 text-xs">横瀬駅から徒歩</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-slate-900">秩父湯元 武甲温泉</td><td class="yes">○</td><td class="py-2 px-3 text-xs">平日¥700 土日祝¥900 / 10:00-21:00（最終入館20:30）</td><td class="py-2 px-3 text-xs">横瀬駅から徒歩</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">秩父温泉 満願の湯</td><td class="yes">○</td><td class="py-2 px-3 text-xs">平日3h¥650／1日¥800 ほか / 10:00-21:00</td><td class="py-2 px-3 text-xs">札所34番のふもと</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">西武秩父駅前温泉 祭の湯</td><td class="yes">○</td><td class="py-2 px-3 text-xs">—</td><td class="py-2 px-3 text-xs">駅直結</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">かおる鉱泉</td><td class="yes">○</td><td class="py-2 px-3 text-xs">¥600(300)</td><td class="py-2 px-3 text-xs">たまご水</td></tr>
@@ -2337,8 +2343,8 @@ tailwind.config = {
             濁りなき、御代にあれど、今年より、八年後は、いとと寿むべし
           </p>
           <p class="mt-2 text-xs text-slate-500">
-            （小池喜孝『秩父嵐』より）— 8年後とは、国会開設が約束されていた明治23年（1890）のこと。
-            <strong>合法的な政治参加を待つ言葉を贈った同じ席で、武装蜂起が決まっている。</strong>
+            （小池喜孝『秩父嵐』より）<br>※ 以前ここで「8年後＝国会開設の明治23年（1890）」と説明していましたが、会議は1884年なので8年後は1892年となり、年代が合いません。歌の原典を確認できるまで、この解釈は保留します。
+            <strong>「八年後」を待つ歌が贈られた同じ席で、武装蜂起が決まっている。</strong>
           </p>
         </div>
 
@@ -2368,7 +2374,7 @@ tailwind.config = {
           千鹿谷は<strong>秩父市上吉田</strong>の山あい。上吉田・下吉田は困民党結成の中心地で、決起集会が開かれた椋神社も下吉田です。
           <strong>事件の震源のただ中にありながら、山ひとつ奥まった場所</strong>——それが千鹿谷でした。
           明治10年代の山村で、他所の人間が何人も集まって話し込んでも不自然でない場所は多くありません。寺や神社は人目につき、役場は官の側。
-          <strong>湯宿だけが「湯に入りに来た」という理由で、集まることを正当化できた。</strong>
+          <strong>湯宿なら「湯に入りに来た」という理由で、人が集まっても目立ちにくかった——そう考えられます。</strong><span class="text-slate-500">（会議が湯宿で開かれたことは記録にありますが、湯宿でなければ集まれなかったとまでは言えません）</span>
         </p>
 
         <div class="mt-4 p-4 bg-white border border-slate-200 rounded-lg">
@@ -2392,6 +2398,9 @@ tailwind.config = {
           <p class="mt-2 text-sm text-body leading-relaxed">
             本ノートは第11章の冒頭で秩父を「鉱泉が主役の湯治場文化」と書いてきました。ところが宿を継いだ坂本さんは、
             <strong class="text-slate-900">「鉱泉宿だったけれど湯治客はいなかった。湯治という習慣は秩父にはなかったらしい」</strong>と語っています。
+          </p>
+          <p class="mt-2 text-xs text-slate-500 leading-relaxed">
+            ※ この宿と、証言の対象となった時期についての記録として紹介します。ジオパーク秩父は明ヶ指の「たまご水」に養生目的の利用や湯治場があったと記しており、秩父全域の湯治の有無は別に確かめる必要があります。
           </p>
           <p class="mt-3 text-sm text-body leading-relaxed">
             では何に使われていたのか。<strong>農休みの宴会場</strong>でした。
@@ -2588,14 +2597,14 @@ tailwind.config = {
         <article class="bg-white rounded-xl border border-purple-200 p-5 shadow-sm md:col-span-2">
           <div class="flex items-start justify-between gap-2">
             <div>
-              <p class="text-xs text-purple-700 font-medium">廃業 ／ 秩父で唯一の放射能泉か</p>
+              <p class="text-xs text-purple-700 font-medium">廃業 ／ 泉質は確認中</p>
               <h4 class="text-base font-semibold text-slate-900 mt-0.5">山田温泉</h4>
               <p class="text-xs text-slate-500 mt-0.5">秩父市山田・横瀬川沿い</p>
             </div>
             <span class="chip bg-slate-200 text-slate-700 text-xs flex-shrink-0">廃業・建物残存</span>
           </div>
           <div class="mt-2 flex flex-wrap gap-1.5">
-            <span class="chip type-放射能泉">放射能泉（約15℃）※要確認</span>
+            <span class="axis-tag">泉質 未確認（ラジウム鉱石を利用との記録あり）</span>
           </div>
           <p class="mt-3 text-sm text-body leading-relaxed">
             新木鉱泉・不動の湯と同じ<strong>横瀬川沿いの徒歩圏</strong>にありながら、現在は廃業。建物が残り、屋根に植物が生えて侵食が進んでいる（2026年8月 現地確認）。
@@ -2606,10 +2615,10 @@ tailwind.config = {
           </ul>
           <div class="mt-3 p-3 bg-purple-50 border border-purple-200 rounded-lg">
             <p class="text-xs text-purple-900 leading-relaxed">
-              ☢ <strong>もし放射能泉であれば、秩父で唯一の例</strong>になります（第3章のとおり全国的にも稀少）。
-              しかもラドンは<strong>半減期3.82日</strong>で湧きたてでしか効果を得られないため、
-              <strong>廃業した放射能泉の湯は原理的に二度と再現できません</strong>。
-              <span class="text-slate-500">※ 泉質は分析書での裏づけが未取得。秩父市の郷土資料・保健所記録での確認が課題。</span>
+              ☢ 2002年の個人の入浴記録には、<strong>鉱泉水を加熱循環し、ラジウム鉱石を利用していた</strong>との記述があります。ただし正式な温泉分析書は未確認で、<strong>天然の放射能泉だったとは断定できません</strong>（鉱石を浴用設備に使うことと、源泉そのものにラドンが含まれることは別の話です）。
+              閉館の記載はありますが、閉館の年月と、源泉がいまどうなっているかも確認中です。
+              <span class="text-slate-500">（以前ここに「廃業した放射能泉の湯は二度と再現できない」と書いていましたが、閉館は源泉の消失を意味せず、泉質も未確認のため削除しました）</span>
+              <span class="text-slate-500">※ 1965年『埼玉県鉱泉調査報告』などの郷土資料・保健所記録での確認が課題。当時案内されていた効能は、医学的な効果の証明としては扱いません。</span>
             </p>
           </div>
         </article>
@@ -2626,7 +2635,7 @@ tailwind.config = {
 
       <!-- 現代の主要温泉 -->
       <h3 class="mt-14 text-xl font-semibold text-slate-900">現代の主要温泉（七湯以外）</h3>
-      <p class="mt-2 text-sm text-body">秩父市・小鹿野町・皆野町・両神に点在。火山がないため<strong>多くが鉱泉（25℃未満）</strong>で加温して提供。</p>
+      <p class="mt-2 text-sm text-body">秩父市・小鹿野町・皆野町・両神に点在。火山がないため<strong>多くが冷鉱泉（25℃未満）</strong>で、浴用には加温して提供する宿が大半。</p>
 
       <div class="mt-5 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
         <article class="bg-white rounded-xl border border-amber-300 p-5 shadow-sm md:col-span-2 lg:col-span-3">
@@ -2685,7 +2694,7 @@ tailwind.config = {
               <strong class="text-slate-900">銅が出たのも、まったく同じ境界でした。</strong>
             </p>
             <p class="mt-2 font-serif text-base text-slate-900 font-semibold">
-              ♨ 同じ断層が、銅と湯を出した。
+              ♨ 同じ断層のそばで、銅と湯が見つかった。
             </p>
             <p class="mt-2 text-sm text-body leading-relaxed">
               1300年前、人はここで銅を掘っていて、その過程で湯に行き当たった。銅は都へ運ばれて貨幣になり、
@@ -2785,13 +2794,14 @@ tailwind.config = {
           <h4 class="text-base font-semibold text-slate-900 mt-0.5">両神温泉薬師の湯 <span class="text-xs font-normal text-slate-500">（両神荘）</span></h4>
           <p class="text-xs text-slate-500 mt-0.5">小鹿野町両神小森707</p>
           <div class="mt-2 flex flex-wrap gap-1.5">
-            <span class="chip type-単純温泉">単純硫黄冷鉱泉</span>
-            <span class="axis-tag">pH 9.2</span>
+            <span class="chip type-単純温泉">アルカリ性単純温泉</span>
+            <span class="axis-tag">pH 9.1</span>
+            <span class="axis-tag">源泉25℃・加温</span>
             <span class="axis-tag !bg-pink-50 !text-pink-700">美肌</span>
           </div>
           <p class="mt-3 text-sm text-body">神経痛・五十肩・慢性消化器病・冷え性・慢性婦人病・疲労回復</p>
-          <p class="mt-2 text-xs text-slate-500">源泉名「両神温泉すずきの湯」フッ素・メタホウ酸含。小鹿野町営国民宿舎。</p>
-          <a href="http://www.chichibu.ne.jp/~ryokamis/" target="_blank" class="mt-3 inline-block text-xs text-primary-500 hover:underline">公式 →</a>
+          <p class="mt-2 text-xs text-slate-500">源泉名「両神温泉すずきの湯」フッ素・メタホウ酸含。小鹿野町営国民宿舎。泉質・pH・泉温は公式サイトの案内による（2026年11月確認）。正式な分析年月は確認中。</p>
+          <a href="https://www.ryokamiso-saitama.jp/spa/" target="_blank" class="mt-3 inline-block text-xs text-primary-500 hover:underline">公式 →</a>
         </article>
 
         <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
@@ -2799,10 +2809,9 @@ tailwind.config = {
           <h4 class="text-base font-semibold text-slate-900 mt-0.5">道の駅 両神温泉薬師の湯</h4>
           <p class="text-xs text-slate-500 mt-0.5">小鹿野町両神薄2380</p>
           <div class="mt-2 flex flex-wrap gap-1.5">
-            <span class="chip type-単純温泉">単純硫黄冷鉱泉</span>
-            <span class="axis-tag">pH 9.2</span>
+            <span class="axis-tag">泉質・pH 確認中</span>
           </div>
-          <p class="mt-3 text-sm text-body">No.15と同じ源泉。両神村ふれあいセンター内の温泉浴場。</p>
+          <p class="mt-3 text-sm text-body">No.15の両神荘とは<strong>別源泉</strong>。元の薬師の湯の湯量が減ったため、2005年5月から「薄（うすき）の湯」を使用。両神村ふれあいセンター内の温泉浴場。</p>
           <div class="mt-3 flex items-center gap-3 text-xs">
             <span class="text-slate-500">¥600 / 10-19:30（火曜休、足湯 ¥0）</span>
           </div>
@@ -2845,7 +2854,7 @@ tailwind.config = {
           <div class="mt-3 p-3 bg-white border border-amber-200 rounded-lg">
             <p class="text-sm text-body leading-relaxed">
               <strong class="text-slate-900">注目したいのは、宿が湯の扱いを正直に開示していること。</strong>
-              公式サイトは<strong>「循環・加水・加温」</strong>と明記しています。源泉18.6℃の冷鉱泉を引湯している以上それは必然で、
+              公式サイトは<strong>「循環・加水・加温」</strong>と明記しています。源泉18.6℃の冷鉱泉を引湯して使う宿が選んだ運用で、
               第16章のORPの理屈でいえば<strong>鮮度は落ちる側</strong>——それを隠さず書いている宿です。
             </p>
             <p class="mt-2 text-sm text-body leading-relaxed">
@@ -3037,7 +3046,7 @@ tailwind.config = {
           <li>① <strong>圧倒的に「硫黄系の冷鉱泉」</strong>が多い。25湯のうち単純硫黄冷鉱泉系がおよそ半数。火山なし＋第三紀層の地質特性。</li>
           <li>② <strong>pH 9前後のアルカリ性が多数派</strong>。ほぼ全湯で「美肌効果あり」（pH 7.5以上）。ヌルヌル・つるすべ系の肌触り。</li>
           <li>③ <strong>湯治場としての伝統が深い</strong>。秩父札所巡礼の宿として続いた歴史。武将・武家の伝説も多数（平将門・長尾景春・札所十郎義雄）。</li>
-          <li>④ <strong>「鉱泉」=25℃未満</strong>のため加温前提。源泉そのままの「源泉かけ流し」は構造上ほぼ存在しない。</li>
+          <li>④ <strong>冷鉱泉（25℃未満）が多い</strong>ため、浴用には加温して提供する宿が大半。循環・加水・かけ流しの別は宿ごとに違うので、各施設の掲示で確認を。</li>
           <li>⑤ <strong>料金は良心的</strong>。日帰り入浴 ¥600〜¥1,000のレンジが中心で、首都圏からの日帰り湯巡りに最適。</li>
         </ul>
       </div>
@@ -3098,7 +3107,7 @@ tailwind.config = {
           <h4 class="text-lg font-bold text-slate-900 mt-1">秩父：堆積岩の冷鉱泉</h4>
           <ul class="mt-3 space-y-1.5 text-sm text-body">
             <li>・<strong>第三紀層</strong>（堆積岩）から染み出す</li>
-            <li>・火山なし → ほぼ <strong>25℃未満（鉱泉）</strong></li>
+            <li>・火山なし → ほぼ <strong>25℃未満（冷鉱泉）</strong></li>
             <li>・主流：<strong>単純硫黄冷鉱泉</strong></li>
             <li>・pH <strong>9前後（弱アルカリ性）</strong></li>
             <li>・「ヌルヌル系・美肌・湯治場」</li>
@@ -3960,7 +3969,7 @@ tailwind.config = {
           ♨ 武甲山は、酒と湯とセメントを同時に出した山だった。
         </p>
         <p class="mt-3 text-sm text-body leading-relaxed">
-          第14章で「<strong>同じ断層が、銅と湯を出した</strong>」（和銅遺跡）と書きました。ここでも同じことが起きています。
+          第14章で「<strong>同じ断層のそばで、銅と湯が見つかった</strong>」（和銅遺跡）と書きました。ここでも同じことが起きています。
           <strong class="text-slate-900">秩父の地質は、産業・食・温泉を同じ根から分岐させている。</strong>
           <span class="text-slate-500">武甲酒造の店舗は築211年で国の登録有形文化財、矢尾本店は近江商人が1748年に持ち込んだ酒造り。
           <strong>酒蔵の年齢（272〜275年）は、秩父七湯の記録（新編武蔵風土記稿1828年）より古い</strong>——秩父では、酒のほうが先に文字になっていました。</span>
@@ -4319,24 +4328,24 @@ tailwind.config = {
               </thead>
               <tbody class="divide-y divide-slate-100">
                 <tr><td class="py-2 px-3 font-medium text-slate-900">自然銅（和銅）</td><td class="py-2 px-3 text-sm">708年に採掘</td><td class="py-2 px-3 text-sm text-body">都へ運ばれ、<strong>和同開珎</strong>に。年号も「和銅」に改元</td></tr>
-                <tr><td class="py-2 px-3 font-medium text-slate-900">冷鉱泉（薬師の湯）</td><td class="py-2 px-3 text-sm">採掘の過程で発見</td><td class="py-2 px-3 text-sm text-body">地元に残り、<strong>目薬と切り傷</strong>の湯に。のちの<strong>和銅鉱泉</strong></td></tr>
+                <tr><td class="py-2 px-3 font-medium text-slate-900">冷鉱泉（薬師の湯）</td><td class="py-2 px-3 text-sm">採掘の過程で発見と伝わる<br><span class="text-xs text-slate-500">（国交省解説文。施設公式は武田信玄の時代の開業と伝える）</span></td><td class="py-2 px-3 text-sm text-body">地元に残り、<strong>目薬と切り傷</strong>の湯に。のちの<strong>和銅鉱泉</strong></td></tr>
               </tbody>
             </table>
           </div>
         </div>
 
         <p class="mt-4 font-serif text-base text-slate-900 font-semibold">
-          ♨ 同じ断層が、銅と湯を出した。片方は貨幣になって都へ行き、片方は薬になって地元に残った。
+          ♨ 同じ断層のそばで、銅と湯が見つかった。片方は貨幣になって都へ行き、片方は薬になって地元に残った。
         </p>
         <p class="mt-3 text-sm text-body leading-relaxed">
           <strong class="text-slate-900">断層は「水の通り道」であると同時に「鉱物の通り道」でもある</strong>——考えてみれば当然ですが、
           第16章でみた温泉ソムリエ教本の記述も、破砕帯を「岩石破片の隙間が温泉水（地下水）の通り道となる」と定義していました。
           その隙間を通ったのが熱水なら鉱脈になり、常温の地下水なら鉱泉になる。
-          <span class="text-slate-500">秩父七湯の最古の湯が日本の貨幣発祥の地と同じ場所にあるのは、伝説ではなく<strong>地質の必然</strong>だったことになります。</span>
+          <span class="text-slate-500">七湯最古と伝わる湯が日本の貨幣発祥の地と同じ場所にあるのは、<strong>同じ地質境界に並んでいる</strong>からだ、という見方ができます。</span>
         </p>
         <p class="mt-3 text-xs text-slate-500">
           ※ 銅の生成（熱水鉱床）と冷鉱泉の湧出は、時間スケールも温度条件も異なる別の現象です。ここで言えるのは
-          「<strong>同じ断層構造が、両方の通り道になった</strong>」までで、成因を同一とするものではありません。
+          「<strong>同じ地質境界のそばに両方がある</strong>」までで、この源泉と銅が同じ経路を通ったという因果は確かめられていません。湯の由来の伝承も、出典によって説明が異なります。
         </p>
       </div>
       <p class="mt-3 text-xs text-slate-500">
@@ -4446,13 +4455,14 @@ tailwind.config = {
               <tr class="bg-red-50"><td class="py-2 px-3 font-medium text-slate-900">収容定員</td><td class="py-2 px-3">4,929 人</td><td class="py-2 px-3 text-red-800 font-medium">46位 — ほぼ最下位</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">年度延宿泊利用人員</td><td class="py-2 px-3">689,441 人</td><td class="py-2 px-3 text-body">41位</td></tr>
               <tr class="bg-emerald-50"><td class="py-2 px-3 font-medium text-slate-900">温泉利用の公衆浴場数</td><td class="py-2 px-3">79 か所</td><td class="py-2 px-3 text-emerald-800 font-medium">34位</td></tr>
-              <tr class="bg-emerald-50"><td class="py-2 px-3 font-medium text-slate-900"><strong>公衆浴場 ÷ 宿泊施設</strong></td><td class="py-2 px-3"><strong>1.98</strong></td><td class="py-2 px-3 text-emerald-800 font-bold">全国2位</td></tr>
+              <tr class="bg-emerald-50"><td class="py-2 px-3 font-medium text-slate-900"><strong>公衆浴場 ÷ 宿泊施設</strong><br><span class="text-xs font-normal text-slate-500">本ノート独自の比率</span></td><td class="py-2 px-3"><strong>1.98</strong></td><td class="py-2 px-3 text-emerald-800 font-bold">2位（当時・独自集計）</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">42℃以上の源泉</td><td class="py-2 px-3">11 本（9.5%）</td><td class="py-2 px-3 text-body">少ない順に10位</td></tr>
             </tbody>
           </table>
         </div>
       </div>
-      <p class="mt-2 text-xs text-slate-500">環境省「令和4年度 温泉利用状況」（令和5年3月末現在）より本ノートが集計。順位は47都道府県中。</p>
+      <p class="mt-2 text-xs text-slate-500">環境省「令和4年度 温泉利用状況」（令和5年3月末現在）より本ノートが集計。順位は47都道府県中。「公衆浴場÷宿泊施設」は環境省の指標ではなく本ノートが独自に計算した比率で、その順位も独自集計です（再検証中）。</p>
+      <p class="mt-1 text-xs text-slate-500">最新の<a href="https://www.env.go.jp/nature/onsen/pdf/6-7_p_1.pdf" target="_blank" class="underline hover:text-primary-500">令和6年度 温泉利用状況</a>（令和7年3月末現在）では、埼玉県は源泉117本・温泉地31・宿泊施設53軒・温泉利用の公衆浴場80か所。同じ比率で計算すると 80÷53＝約1.51 で、令和4年度の1.98から下がっています。</p>
 
       <div class="mt-5 grid md:grid-cols-2 gap-4">
         <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
@@ -4494,12 +4504,12 @@ tailwind.config = {
       </div>
 
       <div class="mt-5 p-5 bg-gradient-to-br from-emerald-50 to-white border border-emerald-200 rounded-xl shadow-sm">
-        <h4 class="font-serif text-lg font-bold text-slate-900">数え直すと、埼玉は全国2位になる</h4>
+        <h4 class="font-serif text-lg font-bold text-slate-900">数え直すと、埼玉は上位に入る（令和4年度）</h4>
         <p class="mt-2 text-sm text-body leading-relaxed">
           <strong class="text-slate-900">「温泉地」＝宿の数で数えるから、埼玉は44位になる。
-          「入れる場所」＝公衆浴場で数え直すと、宿1軒あたり2.0か所で全国2位になる。</strong>
+          「入れる場所」＝公衆浴場を宿の数で割ると、宿1軒あたり2.0か所。本ノートの独自集計では全国2位でした。</strong>
           1位の東京（4.0）は都市型の黒湯銭湯が主体ですから、
-          <strong>山の硫黄冷鉱泉から平野の化石海水まで持ったうえで「通う温泉」に振り切っている県は、実質的に埼玉が唯一</strong>です。
+          <strong>山の硫黄冷鉱泉から平野の化石海水まで持ったうえで「通う温泉」に寄っている県として、埼玉は珍しい存在</strong>です。（公衆浴場の数そのものは34位。令和6年度は比率が約1.51に下がり、最新の順位は再集計中です）
         </p>
         <p class="mt-3 text-sm text-body leading-relaxed">
           有名でないのは、<strong>負けているからではなく、別の競技に出ているから</strong>。
@@ -4767,7 +4777,7 @@ tailwind.config = {
           <div class="p-4 bg-white border border-primary-200 rounded-lg">
             <p class="text-xs text-primary-700 font-medium">でも「日常的に湯に入る営み」で定義したら</p>
             <p class="mt-2 text-sm text-body leading-relaxed">
-              埼玉は<strong class="text-slate-900">むしろ主役側</strong>です。温泉利用の公衆浴場79か所、宿1軒あたり2.0か所で<strong>全国2位</strong>。
+              埼玉は<strong class="text-slate-900">むしろ主役側</strong>です。温泉利用の公衆浴場79か所、宿1軒あたり2.0か所（令和4年度・本ノートの独自比率で当時2位）。
               <strong>沸かしてでも、通ってでも入る</strong>という文化を、いちばん濃く続けてきた県のひとつになります。
             </p>
           </div>
@@ -4886,7 +4896,7 @@ tailwind.config = {
       <div class="mt-5 p-4 bg-primary-50 border border-primary-200 rounded-lg flex items-start gap-3">
         <svg class="w-5 h-5 text-primary-700 flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
         <p class="text-sm text-primary-900 leading-relaxed">
-          <strong>ここが重要</strong>：「源泉かけ流し」は普通、加水・加温・循環・消毒の有無という<strong>手続き</strong>で語られる。野沢温泉はそれを<strong>ORPという測定値</strong>で裏づけている。第6章「分析書の読み方」10ポイントの、事実上の<strong>11番目のチェック項目</strong>になり得る発想。
+          <strong>ここが重要</strong>：「源泉かけ流し」は普通、加水・加温・循環・消毒の有無という<strong>手続き</strong>で語られる。野沢温泉はそれを<strong>ORPという測定値</strong>で示している。第6章「分析書の読み方」10ポイントの、事実上の<strong>11番目のチェック項目</strong>になり得る発想。
         </p>
       </div>
 
@@ -4933,8 +4943,8 @@ tailwind.config = {
           そして原文はこう続けます——<strong class="text-slate-900">「より鮮度の高い浴槽水を実現したいのなら、ORP法により、給湯配管システムのどこに問題があるかチェックすることが可能」。</strong>
         </p>
         <p class="mt-2 text-sm text-body leading-relaxed">
-          つまり<strong>湯口までの配管が長いほど、鮮度は落ちる</strong>。野沢の外湯で「泉源▲と湯口●のORPがほぼ変わらない」という掲示は、
-          <span class="text-slate-500">この理屈でいえば「配管がほとんど無い」ことの証明にあたります。</span>
+          つまり<strong>配管の途中で湯が劣化すれば、ORPで見つけられる</strong>。野沢の外湯で「泉源▲と湯口●のORPがほぼ変わらない」という掲示は、
+          <span class="text-slate-500">この理屈でいえば「湯口までの間で鮮度がほとんど落ちていない」ことを示す測定結果です。ただし配管の長さは、ORPの値だけでは決まりません（流量や滞留時間、測定条件にも左右されます）。</span>
         </p>
       </div>
 
@@ -5104,8 +5114,8 @@ tailwind.config = {
             <tbody class="divide-y divide-slate-100">
               <tr><td class="py-2 px-3 font-medium text-slate-900">成因</td><td class="py-2 px-3">第三紀層・破砕帯浸透型（非火山性）</td><td class="py-2 px-3">火山性（高温泉）</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">主流泉質</td><td class="py-2 px-3">単純硫黄冷鉱泉 pH9前後</td><td class="py-2 px-3">硫黄泉（第3章 代表温泉地掲載）</td></tr>
-              <tr><td class="py-2 px-3 font-medium text-slate-900">源泉温度</td><td class="py-2 px-3">25℃未満（加温前提）</td><td class="py-2 px-3">高温・加水加温なしで供給</td></tr>
-              <tr><td class="py-2 px-3 font-medium text-slate-900">かけ流し</td><td class="py-2 px-3">構造上ほぼ不可能</td><td class="py-2 px-3">全外湯で実現、<strong>ORPで裏づけ</strong></td></tr>
+              <tr><td class="py-2 px-3 font-medium text-slate-900">源泉温度</td><td class="py-2 px-3">25℃未満が多い（浴用には加温が一般的）</td><td class="py-2 px-3">高温・加水加温なしで供給</td></tr>
+              <tr><td class="py-2 px-3 font-medium text-slate-900">かけ流し</td><td class="py-2 px-3">加温が要るため少ない（宿ごとに異なる）</td><td class="py-2 px-3">全外湯で実現（<strong>ORPの実測あり</strong>）</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">運営主体</td><td class="py-2 px-3">民間旅館・日帰り施設</td><td class="py-2 px-3">地縁組織「野沢組」＋湯仲間</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">料金</td><td class="py-2 px-3">¥600〜1,000</td><td class="py-2 px-3">賽銭（実質無料）</td></tr>
               <tr><td class="py-2 px-3 font-medium text-slate-900">文化資源</td><td class="py-2 px-3">札所巡礼・湯治宿</td><td class="py-2 px-3">道祖神祭り（重要無形民俗文化財）</td></tr>
@@ -5190,7 +5200,8 @@ tailwind.config = {
         </div>
       </div>
 
-      <h4 class="mt-8 text-base font-semibold text-slate-900">埼玉を5条件に当てると、全部欠けている</h4>
+      <h4 class="mt-8 text-base font-semibold text-slate-900">埼玉を5条件に当ててみる（本ノートの仮説）</h4>
+      <p class="mt-2 text-xs text-slate-500 leading-relaxed">※ 以下は本ノートの仮説です。温泉街の形成に湯量・温度・交通・滞在文化・開発時期がどう関わったかは、地域ごとの史料で確かめる必要があり、5条件を必要十分な原因として断定するものではありません。</p>
       <div class="mt-4 grid md:grid-cols-2 gap-4">
         <article class="bg-white rounded-xl border border-red-200 p-5 shadow-sm md:col-span-2">
           <p class="text-xs text-red-700 font-medium">条件 ① 湯量 — これが決定打</p>
@@ -5225,18 +5236,20 @@ tailwind.config = {
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
           <p class="text-xs text-slate-500">条件 ③ 距離</p>
-          <h5 class="text-base font-semibold text-slate-900 mt-0.5">江戸に近すぎた</h5>
+          <h5 class="text-base font-semibold text-slate-900 mt-0.5">近さは効いたのか（要検証）</h5>
           <p class="mt-2 text-sm text-body leading-relaxed">
-            箱根の「一夜湯治」（第15章）は、江戸から<strong>歩いて2日</strong>だから泊まる必要があった。
-            埼玉は歩いても<strong>その日のうちに帰れてしまう</strong>。泊まらなければ宿は増えず、宿が増えなければ街にならない——第14章の統計（収容定員46位）は、江戸時代から始まっていた構造です。
+            本ノートは以前「江戸に近すぎて、歩いても日帰りできた」と書いていましたが、これは<strong>江戸時代の巡礼と現代の首都圏の日帰り圏を混同</strong>していました。
+            江戸からの秩父巡礼は宿泊を伴う旅で（札所一巡は約100km・5〜7日、江戸から巡ると約10日。埼玉県立図書館の解説による）、<strong>巡礼宿としての鉱泉宿</strong>もありました。
+            近さが宿の少なさ（第14章・収容定員46位）に効いているとしても、それは鉄道で日帰り圏になった近代以降の話として検証が必要です。
           </p>
         </article>
         <article class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
           <p class="text-xs text-slate-500">条件 ④ 滞在文化</p>
           <h5 class="text-base font-semibold text-slate-900 mt-0.5">「湯治という習慣は秩父にはなかった」</h5>
           <p class="mt-2 text-sm text-body leading-relaxed">
-            千鹿谷鉱泉の証言（第11章）。秩父の湯は<strong>農休みの宴会場</strong>であり、札所巡礼の<strong>経由地</strong>でした。
+            千鹿谷鉱泉の証言（第11章）。この宿では湯は<strong>農休みの宴会場</strong>であり、秩父の湯は札所巡礼の<strong>経由地</strong>でもありました。
             21日滞在する客がいなければ、湯の周りに食堂も土産屋も育たない。<strong>温泉街の経済は滞在時間でできている。</strong>
+            <span class="block mt-1 text-xs text-slate-500">※ ただしこれは一つの宿についての証言です。ジオパーク秩父は明ヶ指の「たまご水」に養生目的の利用や湯治場があったと記しており、秩父全域で湯治がなかったとは言えません。</span>
           </p>
         </article>
         <article class="bg-white rounded-xl border border-amber-300 p-5 shadow-sm md:col-span-2">
@@ -5255,9 +5268,9 @@ tailwind.config = {
 
       <div class="mt-5 p-4 bg-primary-50 border border-primary-200 rounded-lg">
         <p class="text-sm text-body leading-relaxed">
-          <strong class="text-slate-900">まとめると：湯量・温度・距離・滞在文化・タイミング。温泉街の成立条件を、埼玉は5つとも満たさなかった。</strong>
-          どれか1つでもあれば違ったはずです。湯量があれば草津型に、権威が乗れば熱海型に、遠ければ湯治型に、早ければ鉄道型になれた。
-          <span class="text-slate-500">5つ全部欠けるというのは、むしろ見事なほど一貫していて——それは「江戸のすぐ隣の、火山のない台地」という一つの地理的事実の、5つの現れでした。</span>
+          <strong class="text-slate-900">まとめると：湯量・温度・距離・滞在文化・タイミング。本ノートの仮説では、埼玉はこれらの条件に恵まれなかった。</strong>
+          湯量があれば草津型に、権威が乗れば熱海型に、早ければ鉄道型に——という道もあり得たかもしれません。
+          <span class="text-slate-500">湯量と温度は「火山のない台地」という地理的条件と結びついていますが、距離や滞在文化がどう効いたかは、地域ごとの史料でまだ確かめる必要があります。</span>
         </p>
       </div>
 
@@ -5291,7 +5304,7 @@ tailwind.config = {
           <p class="mt-2 text-sm text-body leading-relaxed">
             2030年のユネスコ登録（第15章）で「温泉文化」が定義されるとき、
             <strong>泊まる文化だけが温泉文化なのか</strong>が問われます。
-            公衆浴場÷宿泊施設 全国2位の埼玉は、<strong>「通う型」の代表例</strong>として語る側に回れる位置にいます。
+            宿の数に比べて公衆浴場が多い埼玉は、<strong>「通う型」の代表例</strong>として語る側に回れる位置にいます。
           </p>
         </article>
       </div>
@@ -6071,7 +6084,7 @@ const CHICHIBU_ONSEN = [
   { id:11, name:"丸山鉱泉 花悦の湯",     lat:36.1147, lon:139.1096, status:"active",  seven:false, type:"弱アルカリ性硫黄冷鉱泉", area:"長瀞町",          note:"" },
   { id:12, name:"秩父湯元 武甲温泉",     lat:35.9905, lon:139.1023, status:"active",  seven:false, type:"アルカリ性単純硫黄冷鉱泉", ph:11.1, area:"横瀬町横瀬", note:"pH11.1の強アルカリ／源泉22.0℃／日帰り平日700円" },
   { id:14, name:"将門のかくし湯 みやこ旅館", lat:35.9605, lon:138.9823, status:"active", seven:false, type:"単純硫黄冷鉱泉",   area:"秩父市荒川白久",   note:"平将門の伝説" },
-  { id:15, name:"両神温泉薬師の湯 両神荘", lat:36.0078, lon:138.9750, status:"active",  seven:false, type:"単純硫黄冷鉱泉",     ph:9.2,   area:"小鹿野町両神",     note:"小鹿野町営国民宿舎" },
+  { id:15, name:"両神温泉薬師の湯 両神荘", lat:36.0078, lon:138.9750, status:"active",  seven:false, type:"アルカリ性単純温泉",   ph:9.1,   area:"小鹿野町両神",     note:"小鹿野町営国民宿舎・源泉25℃を加温（公式案内）" },
   { id:16, name:"道の駅 両神温泉薬師の湯", lat:36.0051, lon:138.9713, status:"active",  seven:false, type:"薄（うすき）の湯", area:"小鹿野町両神薄",   note:"1991年 埼玉県初の日帰り温泉施設／両神荘とは別源泉／日帰り¥600 10:00-20:00 火休" },
   { id:17, name:"赤谷温泉 小鹿荘",       lat:36.0359, lon:138.9153, status:"active",  seven:false, type:"アルカリ性単純温泉", ph:10.0, area:"小鹿野町三山243", note:"大竜寺源泉を引湯・18.6℃／明治期の祭り屋台造り・囲炉裏は約130年もの／日帰り¥700 11:00-15:00（日により停止）／貸切露天¥1,500(45分)" },
   { id:18, name:"かおる鉱泉",            lat:36.0731, lon:138.9384, status:"active",  seven:false, type:"弱アルカリ性弱張性冷鉱泉", area:"秩父市上吉田", note:"たまご水／硫化水素臭" },
