@@ -1134,3 +1134,5 @@ header nav .nav-ig+.nav-ig{margin-left:-6px}
 @media(max-width:900px){.join-hero{grid-template-columns:1fr;gap:26px}.join-flow{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.join-flow{grid-template-columns:1fr}.join-flow li{display:grid;grid-template-columns:2.2em 1fr;align-items:baseline}.join-flow li::before{grid-row:1/3;margin:0}.join-apply{padding:22px 20px}.join-apply dl{grid-template-columns:1fr;gap:0}.join-apply dd{margin-bottom:8px}.join-deadline{grid-template-columns:1fr;gap:2px}.join-deadline b{font-size:22px}}
 .join-hero~table th{white-space:nowrap;width:8em;vertical-align:top}
+.call-movie{margin-top:26px}
+.oc-movie{margin:34px 0 10px;max-width:900px}
